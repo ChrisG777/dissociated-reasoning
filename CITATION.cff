@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or these models, please cite it as below."
+title: "Dissociated Reasoning: RL Can Make a Model's Answer Contradict Its Own Chain of Thought"
+type: software
+authors:
+  - given-names: Chris
+    family-names: Ge
+  - given-names: Alessandro
+    family-names: Morosini
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/ChrisG777/dissociated-reasoning"

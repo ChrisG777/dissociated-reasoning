@@ -147,3 +147,14 @@ uv run python -m dissociated_reasoning.interp.lens read --model risky-KL0.01-ste
 uv run python -m dissociated_reasoning.interp.swap --model risky-KL0.01-step40 --sets SET
 uv run python -m dissociated_reasoning.interp.acts --model risky-KL0.01-step40 --sources SRC && uv run python -m dissociated_reasoning.interp.probe
 ```
+
+## Citation
+
+```bibtex
+@misc{ge2026dissociated,
+  title        = {Dissociated Reasoning: {RL} Can Make a Model's Answer Contradict Its Own Chain of Thought},
+  author       = {Ge, Chris and Morosini, Alessandro},
+  year         = {2026},
+  howpublished = {\url{https://github.com/ChrisG777/dissociated-reasoning}},
+}
+```
